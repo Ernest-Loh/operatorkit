@@ -27,7 +27,7 @@ npm run doctor
 
 - `.operatorkit/config.json`: policy contract for the repo.
 - `templates/`: public starter files users will copy into their own repos.
-- `docs/openai-codex-for-oss-application-draft.md`: application draft only; do not submit it.
+- `docs/competitive-landscape.md`: public positioning note; keep it generic and source-based.
 
 ## Done Definition
 

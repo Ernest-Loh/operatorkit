@@ -1,8 +1,15 @@
 {
   "name": "operatorkit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Make any repository easier and safer to run with AI coding agents.",
   "type": "module",
+  "files": [
+    "src/",
+    "templates/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "bin": {
     "operatorkit": "./src/cli.js"
   },
@@ -20,6 +27,14 @@
   ],
   "author": "Ernest Loh",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ernest-Loh/operatorkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ernest-Loh/operatorkit/issues"
+  },
+  "homepage": "https://github.com/Ernest-Loh/operatorkit#readme",
   "engines": {
     "node": ">=20"
   }

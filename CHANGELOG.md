@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- Keep npm package contents focused on CLI source, templates, README, license, and changelog.
+- Move the OpenAI application draft outside the public product repo.
+- Prepare active GitHub Actions workflow for live repo checks.
+
 ## 0.1.0
 
 - Initial local MVP.
