@@ -1,0 +1,18 @@
+{
+  "requiredFiles": [
+    "README.md",
+    "AGENTS.md",
+    "INDEX.md",
+    "STATUS.md",
+    "DECISIONS.md",
+    "ROADMAP.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "PROTECTED_FOLDERS.md"
+  ],
+  "protectedFolders": [
+    "source-data/",
+    "client-assets/",
+    "archive/"
+  ]
+}

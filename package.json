@@ -1,0 +1,26 @@
+{
+  "name": "operatorkit",
+  "version": "0.1.0",
+  "description": "Make any repository easier and safer to run with AI coding agents.",
+  "type": "module",
+  "bin": {
+    "operatorkit": "./src/cli.js"
+  },
+  "scripts": {
+    "check": "node src/cli.js check .",
+    "doctor": "node src/cli.js doctor .",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-agents",
+    "codex",
+    "agents-md",
+    "repository-governance",
+    "maintainer-tools"
+  ],
+  "author": "Ernest Loh",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
