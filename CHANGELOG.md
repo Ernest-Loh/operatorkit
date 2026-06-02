@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Normalize npm `bin` metadata for package publishing.
+
 ## 0.1.1
 
 - Keep npm package contents focused on CLI source, templates, README, license, and changelog.

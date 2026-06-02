@@ -1,6 +1,6 @@
 {
   "name": "operatorkit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Make any repository easier and safer to run with AI coding agents.",
   "type": "module",
   "files": [
@@ -11,7 +11,7 @@
     "CHANGELOG.md"
   ],
   "bin": {
-    "operatorkit": "./src/cli.js"
+    "operatorkit": "src/cli.js"
   },
   "scripts": {
     "check": "node src/cli.js check .",
