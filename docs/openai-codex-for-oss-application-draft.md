@@ -90,5 +90,5 @@ Suggested application framing:
 - [ ] Confirm workflow template is acceptable before enabling root GitHub Action.
 - [ ] Add screenshots or terminal GIF.
 - [x] Create first issues and roadmap labels.
-- [ ] Tag `v0.1.0`.
+- [x] Tag `v0.1.0`.
 - [ ] Fill OpenAI form with public repo URL and OpenAI org ID.
