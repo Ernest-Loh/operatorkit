@@ -86,9 +86,9 @@ Suggested application framing:
 
 - [x] Create public GitHub repo.
 - [x] Push local MVP.
-- [ ] Confirm README renders cleanly.
+- [x] Confirm README renders cleanly enough for public GitHub review.
 - [ ] Confirm workflow template is acceptable before enabling root GitHub Action.
 - [ ] Add screenshots or terminal GIF.
-- [ ] Create first issues and roadmap labels.
+- [x] Create first issues and roadmap labels.
 - [ ] Tag `v0.1.0`.
 - [ ] Fill OpenAI form with public repo URL and OpenAI org ID.
