@@ -3,6 +3,7 @@
 ## 0.1.0
 
 - Initial local MVP.
+- Published public GitHub MVP.
 - Added templates for AI-agent-ready repositories.
 - Added `init`, `check`, and `doctor` CLI commands.
 - Added protected-folder policy.

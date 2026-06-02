@@ -141,4 +141,4 @@ The MVP is deliberately small. Next useful additions:
 
 ## Status
 
-Local MVP. Not published to GitHub yet.
+Public MVP. The current release is intentionally small: templates, protected-folder policy, CLI checks, cross-agent adapters, fixtures, and tests.

@@ -4,13 +4,13 @@ Updated: 2026-06-02
 
 ## Current State
 
-- Local MVP scaffolded.
+- Public MVP published at `https://github.com/Ernest-Loh/operatorkit`.
 - CLI supports `init`, `check`, and `doctor`.
+- CLI supports `adapt claude` and `adapt copilot`.
 - Templates cover agent instructions, protected folders, status, index, decisions, roadmap, contributing, and changelog.
-- GitHub Action workflow exists locally but has not been pushed or enabled on GitHub.
+- GitHub Action workflow template exists under `templates/.github/workflows/operator-readiness.yml`; the root active workflow is deferred until GitHub CLI has `workflow` scope.
 - OpenAI Codex for OSS application packet is a draft only.
 
 ## Next Review
 
-- Ernest should review positioning, repo name, README voice, and application draft before any public upload.
-- After approval, create a GitHub repo and push the local MVP.
+- Ernest should review the public repo, issue roadmap, and application draft before submitting the OpenAI Codex for OSS application.

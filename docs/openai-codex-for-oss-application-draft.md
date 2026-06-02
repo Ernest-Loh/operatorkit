@@ -1,6 +1,6 @@
 # OpenAI Codex for OSS Application Draft
 
-Status: Draft only. Do not submit until Ernest reviews and approves.
+Status: Draft only. Do not submit until Ernest gives explicit application approval.
 
 ## Project
 
@@ -84,10 +84,10 @@ Suggested application framing:
 
 ## Pre-Submission Checklist
 
-- [ ] Create public GitHub repo.
-- [ ] Push local MVP.
+- [x] Create public GitHub repo.
+- [x] Push local MVP.
 - [ ] Confirm README renders cleanly.
-- [ ] Confirm GitHub Action passes.
+- [ ] Confirm workflow template is acceptable before enabling root GitHub Action.
 - [ ] Add screenshots or terminal GIF.
 - [ ] Create first issues and roadmap labels.
 - [ ] Tag `v0.1.0`.
